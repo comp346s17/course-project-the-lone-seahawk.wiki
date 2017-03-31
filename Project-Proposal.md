@@ -6,10 +6,10 @@
 
 “Photogenic” is a customizable photo gallery website that displays photos with fun layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
 
-- Landing page shows featured photos in a slideshow style
-- Gallery page shows all or selected photos in a list style
-- About page has information about the photographer (me)
-- Instagram page shows photos from my instagram account
+- Landing page: featured photos in a slideshow style
+- Gallery page: all or selected photos in a list style
+- About page: information about the photographer (me)
+- Instagram page: photos from my instagram account
 
 The gallery page has two modes: edit mode and view mode. The gallery page defaults to the view mode. The user needs to login as an administrator to use the edit mode. In the edit mode, the administrator can upload and delete photos, edit tags of photos, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos.
 

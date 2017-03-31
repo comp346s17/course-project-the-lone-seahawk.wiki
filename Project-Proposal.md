@@ -4,7 +4,7 @@
 
 ### 1. DESCRIPTION
 
-“Photogenic” is a customizable photo gallery website that stores and displays photos with different layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
+“Photogenic” is a customizable photo gallery website that displays photos with fun layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
 
 - Landing page shows featured photos in a slideshow style
 - Gallery page shows all or selected photos in a list style

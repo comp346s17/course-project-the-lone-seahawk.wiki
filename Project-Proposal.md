@@ -11,7 +11,7 @@
 - About page has information about the photographer (me)
 - Instagram page shows photos from my instagram account
 
-The gallery page has two modes: edit mode and view mode. The gallery page defaults to the view mode. The edit mode can be accessed by clicking the edit mode button, which asks the user to login to the administrator’s account with a username and a password. In the edit mode, the administrator can upload and delete photos, edit tags of photos, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos. Visitors can enlarge a photo by clicking on it (optionally, the photos can be enlarged to full-screen size). 
+The gallery page has two modes: edit mode and view mode. The gallery page defaults to the view mode. The user needs to login as an administrator to use the edit mode. In the edit mode, the administrator can upload and delete photos, edit tags of photos, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos.
 
 Each uploaded photo is required to have 4 categories of tags: Title, Series, Publish Date and Featured Photo (check box). These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 

@@ -4,15 +4,20 @@
 
 ### 1. DESCRIPTION
 
-“Photogenic” is a customizable photo gallery website that stores and displays photos with different layouts and effects. The two main pages of the website are the landing page and the gallery page. The landing page shows featured photos in a slideshow style, and the gallery page shows all or selected photos in a list style.
+“Photogenic” is a customizable photo gallery website that stores and displays photos with different layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
 
-Each uploaded photo is required to be tagged with 4 category fields: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
+- Landing page shows featured photos in a slideshow style
+- Gallery page shows all or selected photos in a list style
+- About page has information about the photographer (me)
+- Instagram page shows photos from my instagram account
 
-There are two main modes of the website: edit mode and view mode. The website defaults to the view mode. The edit mode can be accessed by clicking the edit mode button, which asks the user to login to the administrator’s account with a username and a password. In the edit mode, the administrator can upload and delete photos, edit photo series, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos. 
+The gallery page has two modes: edit mode and view mode. The gallery page defaults to the view mode. The edit mode can be accessed by clicking the edit mode button, which asks the user to login to the administrator’s account with a username and a password. In the edit mode, the administrator can upload and delete photos, edit tags of photos, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos. Visitors can enlarge a photo by clicking on it (optionally, the photos can be enlarged to full-screen size). 
+
+Each uploaded photo is required to have 4 categories of tags: Title, Series, Publish Date and Featured Photo (check box). These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 
 ### 2. REQUIREMENTS
 
-One of the dynamic features of the website is the slideshow display. The administrator chooses the featured photos (using "featured photo" tag) to be displayed on the landing page in a slideshow style. The slideshow photos are chosen randomly from the pool of featured photos and updated with a specified time interval. The slideshow feature requires Javascript (Jquery will be used) as the photos need to be dynamically updated.
+One of the dynamic features of the website is the slideshow display. The administrator chooses the featured photos (using "featured photo" tag) to be displayed on the landing page in a slideshow style. The slideshow photos are chosen randomly from the pool of featured photos and updated with a specified time interval. The slideshow feature requires Javascript (Jquery will be used) as the photos need to be dynamically updated. 
 
 Another dynamic feature is the filter search. The website allows users to search in the navigation bar and filter photos by tags. When a visitor searches with certain tag(s), the website dynamically updates and rearranges the photos to display only the ones that contain the tag(s). The user sends a HTTP request by searching for tags in the navigation bar. The filter search feature requires Ajax as the website needs to load data from a server without refreshing the page.
 

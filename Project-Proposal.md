@@ -4,7 +4,7 @@
 
 ### 1. DESCRIPTION
 
-“Photogenic” is a customizable photo gallery website that stores, organizes and displays photos with different layouts and effects. The two main pages of the website are landing page and gallery page. Landing page shows featured photos in a slideshow style, and gallery page shows all or selected photos in a list style.
+“Photogenic” is a customizable photo gallery website that stores and displays photos with different layouts and effects. The two main pages of the website are landing page and gallery page. Landing page shows featured photos in a slideshow style, and gallery page shows all or selected photos in a list style.
 
 Each uploaded photo is required to be tagged with 4 tags: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 

@@ -6,7 +6,7 @@
 
 “Photogenic” is a customizable photo gallery website that stores and displays photos with different layouts and effects. The two main pages of the website are the landing page and the gallery page. The landing page shows featured photos in a slideshow style, and the gallery page shows all or selected photos in a list style.
 
-Each uploaded photo is required to be tagged with 4 tags: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
+Each uploaded photo is required to be tagged with 4 category fields: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 
 There are two main modes of the website: edit mode and view mode. The website defaults to the view mode. The edit mode can be accessed by clicking the edit mode button, which asks the user to login to the administrator’s account with a username and a password. In the edit mode, the administrator can upload and delete photos, edit photo series, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos. 
 

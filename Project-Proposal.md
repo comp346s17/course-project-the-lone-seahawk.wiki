@@ -6,18 +6,17 @@
 
 “Photogenic” is a customizable photo gallery website that stores, organizes and displays photos with different layouts and effects. The two main pages of the website are landing page and gallery page. Landing page shows featured photos in a slideshow style, and gallery page shows all or selected photos in a list style.
 
-Each uploaded photo is required to be tagged with 4 category fields: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
+Each uploaded photo is required to be tagged with 4 tags: Title, Series, Publish Date and Featured Photo. These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 
 There are two main modes of the website: edit mode and view mode. The website defaults to the view mode. The edit mode can be accessed by clicking the edit mode button, which asks the user to login to the administrator’s account with a username and a password. In the edit mode, the administrator can upload and delete photos, edit photo series, and apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos. 
 
 ### 2. REQUIREMENTS
 
-One of the dynamic features of the website is slideshow display. The administrator chooses the featured photos to be displayed on the landing page in a slideshow style. The slideshow photos are chosen randomly from the pool of featured photos and updated with a specified time interval. The slideshow feature requires Javascript (Jquery will be used) as the photos need to be dynamically updated.
+One of the dynamic features of the website is the slideshow display. The administrator chooses the featured photos (using "featured photo" tag) to be displayed on the landing page in a slideshow style. The slideshow photos are chosen randomly from the pool of featured photos and updated with a specified time interval. The slideshow feature requires Javascript (Jquery will be used) as the photos need to be dynamically updated.
 
-Another dynamic feature is filter search. The website allows users to search for photos with tags such as photo title, series title and published date. When a visitor searches with specific tag(s), the website dynamically rearranges the photos to display only the ones that contain the tag(s). User sends a HTTP request by selecting and submitting tags that are in the dropdown menu on the navigation bar. The filter search feature requires Ajax as the website needs to load data from the server without refreshing the page.
+Another dynamic feature is the filter search. The website allows users to search in the navigation bar and filter photos by tags. When a visitor searches with certain tag(s), the website dynamically updates and rearranges the photos to display only the ones that contain the tag(s). The user sends a HTTP request by searching for tags in the navigation bar. The filter search feature requires Ajax as the website needs to load data from a server without refreshing the page.
 
-
-The website will feature simplistic and elegant design with consistent theme and colors. Bootstrap CSS and an external CSS stylesheet will used for styling. 
+The website will feature simplistic and elegant design with consistent theme and colors. Bootstrap CSS and external CSS stylesheets will used for styling. 
 
 ### 3. RESPONSIBILITIES
 

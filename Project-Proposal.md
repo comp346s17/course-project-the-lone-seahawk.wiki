@@ -24,16 +24,12 @@ Since I am an one-man-team, I will be working on all parts of the website includ
 
 ### 4. DEVELOPMENT PLAN
 
-**3/30**
-- Due: Proposal
-
 **wk of 4/2**
 - Come up with a list of acceptance criteria
 - Make navigation diagram
 - Create wireframe and then mockup (decide on user interface and site architecture)
 - Get feedbacks on the mockup
-**4/6**
-- Due: Stories and Design
+- **Stories and Design due on 4/6**
 
 **wk of 4/9**
 - Create all pages of the website (Html)
@@ -43,25 +39,19 @@ Since I am an one-man-team, I will be working on all parts of the website includ
 **wk of 4/16**
 - Work on the interactive parts of the website (Javascript)
 - Add Ajax calls
+- **Client-Side Implementation due on 4/20**
 
-**4/20**
-- Due: Client-Side Implementation
-
-******wk of 4/23******
+**wk of 4/23**
 - Layout server side architecture (database tables and GET/POST methods)
 - Work on Django server
 - Modify Html and Javascript so the frontend works connects to the backend
 - Write up README with description and instruction of the website
+- **Server-Side Implementation due on 4/27**
 
-******4/27******
-- Due: Server-Side Implementation
-
-******wk of 4/30******
+**wk of 4/30**
 - Edit and refactor code as needed
 - Prepare the final presentation
-
-******5/4******
-- Final presentations@10:30a - 12:30p
+- **Final presentations@10:30a - 12:30p on 5/4** 
 
 ### 5. REQUESTED SUPPORT
 

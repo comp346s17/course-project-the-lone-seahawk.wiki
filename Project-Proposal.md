@@ -1,10 +1,10 @@
 ******Team Member:****** Tianyi Liu <br>
 ******Team Name:****** the-lone-seahawk <br>
-******Website Title:****** Photogenic <br>
+******Website Title:****** tianyiliu.com <br>
 
 ### 1. DESCRIPTION
 
-“Photogenic” is a customizable photo gallery website that displays photos with fun layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
+“tianyiliu.com” is a customizable photo gallery website that displays photos with fun layouts and effects. The 4 pages of the website are landing page, gallery page, about page and instagram page. The content of each page is summarized below:
 
 - Landing page: featured photos in a slideshow style
 - Gallery page: all or selected photos in a list style

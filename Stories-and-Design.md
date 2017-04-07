@@ -21,4 +21,4 @@ An administrator can login to the Django admin site to upload, delete and tag/un
 
 **Navigation Diagram, Wireframes & Mockup**
 
-See repository.
+[Link to Google Drive](https://drive.google.com/drive/folders/0Bz7rsIF2_ovaRTY0dHdkNXlabUk?usp=sharing)

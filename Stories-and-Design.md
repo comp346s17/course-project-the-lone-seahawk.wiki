@@ -1,4 +1,4 @@
-**Types of Users**
+**Users of the website**
 * Visitor
 * Administrator
 

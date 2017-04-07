@@ -11,7 +11,7 @@
 - About page: information about the photographer (me)
 - Instagram page: photos from my instagram account
 
-The gallery page has two modes: effect mode and view mode. The gallery page defaults to the view mode. In the view mode, users can expand photos by clicking and rearrange photos by dragging. In the effect mode, the user can apply layouts and effects to photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos (only administrator can via Django admin site).
+The gallery page has two modes: effect mode and view mode. The gallery page defaults to the view mode. In the view mode, users can expand photos by clicking and rearrange photos by dragging. In the effect mode, usera can apply layouts and effects to the photos. Visitors of the website can view and interact with the photos but cannot upload or delete photos (only administrator can upload and delete photos on Django admin site).
 
 Each uploaded photo is required to have 4 categories of tags: Title, Series, Publish Date and Featured Photo (check box). These tags are used to sort the photos when a user searches for photos. All pages of the website has a navigation bar at the top with a search box. Users can filter the photos on the current page by searching with one or more tags. When a user searches for tag(s), the website updates the photos with only the photos containing selected tags. 
 

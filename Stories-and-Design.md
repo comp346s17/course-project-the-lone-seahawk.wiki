@@ -11,3 +11,7 @@ The landing page shows the featured photos in a slideshow display. A visitor can
 
 <u>List View</u><br>
 The gallery page shows all or selected photos in a list display. When a visitor hovers over a photo, the photo is highlighted. Each photo can be clicked to expand into a full screen view and dragged to rearrange its position in the list.
+
+**Navigation Diagram, Wireframes & Mockup**
+
+See repository.

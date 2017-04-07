@@ -1,3 +1,7 @@
+**Types of Users**
+1) Visitor
+2) Administrator
+
 **Key Stories & Acceptance Criteria**
 
 <u>Navigation Bar</u><br>
@@ -11,6 +15,9 @@ The landing page shows the featured photos in a slideshow display. A visitor can
 
 <u>List View</u><br>
 The gallery page shows all or selected photos in a list display. When a visitor hovers over a photo, the photo is highlighted. Each photo can be clicked to expand into a full screen view and dragged to rearrange its position in the list.
+
+<u>Django Server</u><br>
+An administrator can login to the Django admin site to upload, delete and tag/untag photos.
 
 **Navigation Diagram, Wireframes & Mockup**
 

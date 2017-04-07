@@ -1,7 +1,3 @@
-**Users of the website**
-* Visitor
-* Administrator
-
 **Key Stories & Acceptance Criteria**
 
 <u>Navigation Bar</u><br>

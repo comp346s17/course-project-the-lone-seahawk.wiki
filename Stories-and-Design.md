@@ -1,13 +1,20 @@
-**Key Stories and Acceptance Criteria**
+**Types of Users**
+* Visitor
+* Administrator
+
+**Key Stories & Acceptance Criteria**
 
 <u>Navigation Bar</u><br>
-An user can access the navigation bar at the top of each web page. The navigation bar has the website logo and the main menu button. The logo links to the landing page. The main menu button expands a dropdown on the right hand side that contains a list of links to all other web pages. While an user operates on the main menu dropdown, the background freezes. 
+A visitor can access the navigation bar at the top of each web page. The navigation bar has the website logo and the main menu button. The logo links to the landing page. The main menu button expands a dropdown on the right hand side that contains a list of links to all other web pages. While a visitor operates on the main menu dropdown, the background freezes. 
 
 <u>Effects Button</u><br>
-When an user is on the gallery page, an additional “effects button” appears on the navigation bar. Similar to the main menu, it opens a dropdown menu on the right hand side of the web page. The menu contains buttons that can change the display options and filtering of the photos on the gallery page.
+When a visitor is on the gallery page, an additional “effects button” appears on the navigation bar. Similar to the main menu, it opens a dropdown menu on the right hand side of the web page. The menu contains buttons that can change the display options and filtering of the photos on the gallery page.
 
 <u>Slideshow View</u><br>
-The landing page shows the featured photos in a slideshow display. An user can click on the arrows on the slideshow to skip forward or backward.
+The landing page shows the featured photos in a slideshow display. A visitor can click on the arrows on the slideshow to skip forward or backward.
 
 <u>List View</u><br>
-The gallery page shows all or selected photos in a list display. When an user hovers over a photo, the photo is highlighted. Each photo can be clicked to expand into a full screen view and dragged to rearrange its position in the list. 
+The gallery page shows all or selected photos in a list display. When a visitor hovers over a photo, the photo is highlighted. Each photo can be clicked to expand into a full screen view and dragged to rearrange its position in the list.
+
+<u>Edit Mode</u><br>
+An administrator can upload, delete, and edit photos.
